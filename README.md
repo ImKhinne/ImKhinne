@@ -1,74 +1,39 @@
 <div align="center">
 
-<!-- Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020c1b,50:0077b6,100:00b4d8&height=140&section=header&text=Khinne&fontSize=48&fontColor=caf0f8&animation=fadeIn&fontAlignY=38&desc=hello%20i'm&descSize=16&descAlignY=18&descColor=90e0ef" width="100%" />
+<img src="assets/hero-dashboard.svg" alt="Khinne Deep Ocean terminal dashboard" width="100%" />
 
-<!-- Dynamic Typing -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1000&color=00b4d8&center=true&vCenter=true&width=440&lines=WhatsApp+%26+Telegram+Bot+Developer;Full-Stack+Web+Tools+Builder;Mobile-First+%E2%80%94+Termux+%26+SSH;Building+whatever%2C+whenever+mood+hits." />
-</a>
+<img src="assets/streak-stats.svg" alt="Contribution streak statistics" width="100%" />
 
-<br/>
+<img src="assets/contrib-isometric.svg" alt="Isometric contribution depth pillars" width="100%" />
 
-<!-- Badges -->
-<img src="https://komarev.com/ghpvc/?username=ImKhinne&style=for-the-badge&color=0077b6&label=VISITORS" />
-<img src="https://img.shields.io/badge/LOCATION-INDONESIA-020c1b?style=for-the-badge&labelColor=0077b6&color=020c1b" />
-<img src="https://img.shields.io/badge/WORKFLOW-TERMUX%20%2F%20SSH-020c1b?style=for-the-badge&labelColor=00b4d8&color=020c1b" />
+<img src="assets/contrib-heatmap.svg" alt="Contribution heatmap" width="100%" />
 
-<br/><br/>
+<img src="assets/stack-tree.svg" alt="Stack and environment tree" width="100%" />
 
-> *“ ideas don't build themselves. ”*
+<img src="assets/credits.svg" alt="Profile credits" width="100%" />
 
 </div>
 
----
+### Active Repositories
 
-### ⟡ &nbsp;featured projects
+| Repository | Focus & Stack |
+| --- | --- |
+| [khinne-baileys](https://github.com/ImKhinne/khinne-baileys) - no language reported | No description provided. Primary language not reported yet. |
+| [khinne-rs](https://github.com/ImKhinne/khinne-rs) - Rust | Clean-room modular Rust WhatsApp bot engine with compile-time plugins, panic isolation, mock-testable transport, and SHA-256 verified launcher. |
+| [animehub-api](https://github.com/ImKhinne/animehub-api) - JavaScript | Zero-dependency full-media Anime REST API wrapper with direct MP4 & embed streams (No Ads/Bloat). |
+| [templateviral-scraper](https://github.com/ImKhinne/templateviral-scraper) - JavaScript | Clean catalog + timeline/slot scraper for templateviral.web.id. |
+| [wa-hd-status-scraper](https://github.com/ImKhinne/wa-hd-status-scraper) - JavaScript | No description provided. |
+| [archivetune-scraper](https://github.com/ImKhinne/archivetune-scraper) - JavaScript | Low-dependency Node.js ESM scraper for YouTube Music, reverse-engineered from ArchiveTune 16.1.0. |
+| [alyaoffcid-scraper-api](https://github.com/ImKhinne/alyaoffcid-scraper-api) - JavaScript | Unofficial Node.js (ESM) scraper/API client for Alya Community (alyaoffcid.my.id) - anime, dracin, komik, music, downloader + reverse-engineering docs. |
+| [wibuku-scraper](https://github.com/ImKhinne/wibuku-scraper) - JavaScript | No description provided. |
+| [donghive-scraper](https://github.com/ImKhinne/donghive-scraper) - JavaScript | Donghive donghua scraper (ongoing, search, detail, episode stream). |
+| [DB-one](https://github.com/ImKhinne/DB-one) - no language reported | No description provided. Primary language not reported yet. |
 
-| project | stack | description |
-|---|---|---|
-| **[AllSave](https://saveall-khinne.vercel.app)** | `Web` `API` `Vercel` | Multi-platform media downloader (YouTube, TikTok, IG, X, Spotify) |
-| **[AnimeHub Scraper](https://github.com/ImKhinne/animehub-scraper)** | `Node.js` `Axios` | Lightweight full-media anime catalog & stream resolver without bloat |
-| **WhatsApp Bot MD** | `Baileys` `Node.js` | Modular multi-device WhatsApp bot dengan sistem plugin & hot-reload |
-| **Telegram Bot** | `Node.js` `FFmpeg` | Multi-functional automation & media downloader bot |
-
----
-
-### ⟡ &nbsp;tech stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,html,css,linux,git,bash,npm,supabase,sqlite,vercel,cloudflare&perline=7&theme=dark" />
-</div>
-
----
-
-### ⟡ &nbsp;github analytics
+### Connect
 
 <div align="center">
 
-<!-- Streak Stats (Full Width agar tajam di HP) -->
-<img src="https://streak-stats.demolab.com/?user=ImKhinne&hide_border=true&background=020c1b&ring=00b4d8&fire=00e5ff&currStreakLabel=00b4d8&sideLabels=0077b6&dates=90e0ef&sideNums=00e5ff&currStreakNum=caf0f8" width="100%" />
-
-<br/>
-
-<!-- Profile Summary & Activity Graph (Pengganti widget Vercel yang mati) -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ImKhinne&theme=github_dark" width="100%" />
-
-<br/>
-
-<!-- Language Breakdown -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ImKhinne&theme=github_dark" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ImKhinne&theme=github_dark" width="49%" />
+[![GitHub](https://img.shields.io/badge/GITHUB-ImKhinne-0077b6?style=for-the-badge&logo=github&logoColor=e6f4ff&labelColor=091526)](https://github.com/ImKhinne)
+[![Repositories](https://img.shields.io/badge/REPOSITORIES-EXPLORE-0077b6?style=for-the-badge&logo=github&logoColor=e6f4ff&labelColor=091526)](https://github.com/ImKhinne?tab=repositories)
 
 </div>
-
----
-
-<div align="center">
-
-<sub>⟡ &nbsp;building whatever, whenever mood hits &nbsp;·&nbsp; SSH on mobile &nbsp;⟡</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020c1b,50:0077b6,100:00b4d8&height=100&section=footer&animation=fadeIn" width="100%" />
-
-</div>
-

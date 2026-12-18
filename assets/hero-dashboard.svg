@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 546" width="100%" role="img" aria-label="Deep Ocean terminal profile dashboard for Khinne">
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+  <rect width="880" height="546" fill="#040b16"/>
+  <rect x="16" y="16" width="848" height="514" rx="18" fill="#091526" stroke="#193957" stroke-width="2"/>
+  <rect x="17" y="17" width="846" height="47" rx="17" fill="#040b16" opacity="0.45"/>
+  <line x1="16" y1="64" x2="864" y2="64" stroke="#193957" stroke-width="1.5"/>
+  <circle cx="40" cy="40" r="5" fill="#193957"/>
+  <circle cx="58" cy="40" r="5" fill="#0077b6"/>
+  <circle cx="76" cy="40" r="5" fill="#00b4d8"/>
+  <text x="102" y="46" font-size="20" fill="#7fa6c9">khinne@ocean-node:~$ hero --dashboard</text>
+  <text x="840" y="46" font-size="16" letter-spacing="1.5" text-anchor="end" fill="#48cae4">LIVE</text>
+  <line x1="16" y1="496" x2="864" y2="496" stroke="#193957" stroke-width="1"/>
+  <text x="40" y="518" font-size="15" fill="#7fa6c9">deep-ocean terminal / api.github.com / synced 2026-12-18</text>
+<defs>
+    <radialGradient id="sonarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00b4d8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#040b16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sonarSweep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48cae4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0077b6" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+      .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="36" y="76" width="372" height="402" rx="14" fill="#071322" stroke="#193957" stroke-width="1.5"/>
+  <circle cx="222" cy="172" r="108" fill="url(#sonarGlow)"/>
+  <g>
+    <circle cx="222" cy="172" r="76" fill="#06111f" stroke="#193957" stroke-width="2"/>
+    <circle cx="222" cy="172" r="62" fill="none" stroke="#0c4a6e" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <circle cx="222" cy="172" r="48" fill="none" stroke="#0077b6" stroke-width="1.5" opacity="0.55"/>
+    <path d="M222 172 L222 100 A72 72 0 0 1 284 136 Z" fill="url(#sonarSweep)" class="pulse"/>
+    <circle cx="222" cy="172" r="4" fill="#48cae4"/>
+    <path d="M162 214 C178 202 194 226 210 214 S242 202 258 214 S278 224 282 214" fill="none" stroke="#00b4d8" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+    <path d="M174 228 C188 218 200 238 214 228 S242 218 254 228 S266 236 270 228" fill="none" stroke="#0077b6" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+    <path d="M212 152 L224 162 L212 172" fill="none" stroke="#e6f4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="229" y="167" width="14" height="5" rx="2.5" fill="#48cae4"/>
+  </g>
+  <text x="222" y="292" font-size="52" font-weight="700" text-anchor="middle" fill="#e6f4ff">Khinne</text>
+  <text x="222" y="326" font-size="24" text-anchor="middle" fill="#00b4d8">(ImKhinne)</text>
+  <text x="222" y="370" font-size="21" text-anchor="middle" fill="#7fa6c9">Independent developer</text>
+  <text x="222" y="396" font-size="21" text-anchor="middle" fill="#7fa6c9">WhatsApp bot + web tools</text>
+  <text x="222" y="422" font-size="21" text-anchor="middle" fill="#7fa6c9">SSH on mobile</text>
+  <g>
+    <rect x="424" y="76" width="420" height="402" rx="14" fill="#071322" stroke="#193957" stroke-width="1.5"/>
+    <g>
+    <rect x="440" y="92" width="188" height="100" rx="12" fill="#040b16" stroke="#193957" stroke-width="1.5"/>
+    <text x="456" y="115" font-size="13" letter-spacing="1.2" fill="#7fa6c9">TOTAL</text>
+    <text x="456" y="134" font-size="17" fill="#7fa6c9">CONTRIBUTIONS</text>
+    <text x="456" y="178" font-size="42" font-weight="700" fill="#00b4d8">71</text>
+  </g>
+    <g>
+    <rect x="640" y="92" width="188" height="100" rx="12" fill="#040b16" stroke="#193957" stroke-width="1.5"/>
+    <text x="656" y="115" font-size="13" letter-spacing="1.2" fill="#7fa6c9">PUBLIC</text>
+    <text x="656" y="134" font-size="17" fill="#7fa6c9">REPOS</text>
+    <text x="656" y="178" font-size="42" font-weight="700" fill="#00b4d8">11</text>
+  </g>
+    <g>
+    <rect x="440" y="204" width="188" height="100" rx="12" fill="#040b16" stroke="#193957" stroke-width="1.5"/>
+    <text x="456" y="227" font-size="13" letter-spacing="1.2" fill="#7fa6c9">TOTAL</text>
+    <text x="456" y="246" font-size="17" fill="#7fa6c9">STARS</text>
+    <text x="456" y="290" font-size="42" font-weight="700" fill="#00b4d8">6</text>
+  </g>
+    <g>
+    <rect x="640" y="204" width="188" height="100" rx="12" fill="#040b16" stroke="#193957" stroke-width="1.5"/>
+    <text x="656" y="227" font-size="13" letter-spacing="1.2" fill="#7fa6c9">TOTAL</text>
+    <text x="656" y="246" font-size="17" fill="#7fa6c9">FORKS</text>
+    <text x="656" y="290" font-size="42" font-weight="700" fill="#00b4d8">0</text>
+  </g>
+    <text x="440" y="338" font-size="19" letter-spacing="1" fill="#7fa6c9">STACK SPECTRUM</text>
+    <rect x="440" y="352" width="388" height="22" rx="11" fill="#0c2034"/>
+    <rect x="440.0" y="352" width="235.2" height="22" rx="4" fill="#00b4d8"/><rect x="679.2" y="352" width="139.6" height="22" rx="4" fill="#0077b6"/><rect x="822.8" y="352" width="5.2" height="22" rx="4" fill="#48cae4"/>
+    <g>
+        <circle cx="446" cy="400" r="5" fill="#00b4d8"/>
+        <text x="462" y="406" font-size="19" fill="#e6f4ff">JavaScript</text>
+        <text x="828" y="406" font-size="19" text-anchor="end" fill="#7fa6c9">61.9%</text>
+      </g><g>
+        <circle cx="446" cy="426" r="5" fill="#0077b6"/>
+        <text x="462" y="432" font-size="19" fill="#e6f4ff">Rust</text>
+        <text x="828" y="432" font-size="19" text-anchor="end" fill="#7fa6c9">36.7%</text>
+      </g><g>
+        <circle cx="446" cy="452" r="5" fill="#48cae4"/>
+        <text x="462" y="458" font-size="19" fill="#e6f4ff">Shell</text>
+        <text x="828" y="458" font-size="19" text-anchor="end" fill="#7fa6c9">1.4%</text>
+      </g>
+  </g>
+</g>
+</svg>

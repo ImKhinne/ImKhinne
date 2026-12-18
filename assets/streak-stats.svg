@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="100%" role="img" aria-label="Contribution streak statistics for ImKhinne">
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+  <rect width="880" height="300" fill="#040b16"/>
+  <rect x="16" y="16" width="848" height="268" rx="18" fill="#091526" stroke="#193957" stroke-width="2"/>
+  <rect x="17" y="17" width="846" height="47" rx="17" fill="#040b16" opacity="0.45"/>
+  <line x1="16" y1="64" x2="864" y2="64" stroke="#193957" stroke-width="1.5"/>
+  <circle cx="40" cy="40" r="5" fill="#193957"/>
+  <circle cx="58" cy="40" r="5" fill="#0077b6"/>
+  <circle cx="76" cy="40" r="5" fill="#00b4d8"/>
+  <text x="102" y="46" font-size="20" fill="#7fa6c9">khinne@ocean-node:~$ streak --window=12mo</text>
+  <text x="840" y="46" font-size="16" letter-spacing="1.5" text-anchor="end" fill="#48cae4">STREAK</text>
+  <line x1="16" y1="250" x2="864" y2="250" stroke="#193957" stroke-width="1"/>
+  <text x="40" y="272" font-size="15" fill="#7fa6c9">data: GitHub contribution calendar / synced 2026-12-18</text>
+<line x1="312" y1="84" x2="312" y2="232" stroke="#193957" stroke-width="1.5"/>
+  <line x1="606" y1="84" x2="606" y2="232" stroke="#193957" stroke-width="1.5"/>
+  <text x="36" y="98" font-size="19" letter-spacing="0.5" fill="#7fa6c9">TOTAL CONTRIBUTIONS</text>
+  <text x="36" y="178" font-size="72" font-weight="700" fill="#00b4d8">71</text>
+  <text x="36" y="214" font-size="20" fill="#7fa6c9">last 12 months</text>
+  <text x="459" y="98" font-size="19" letter-spacing="0.5" text-anchor="middle" fill="#7fa6c9">CURRENT STREAK</text>
+  <circle cx="459" cy="158" r="46" fill="none" stroke="#193957" stroke-width="11"/>
+  <circle cx="459" cy="158" r="46" fill="none" stroke="#00b4d8" stroke-width="11" stroke-linecap="round" stroke-dasharray="289.0" stroke-dashoffset="0.0" transform="rotate(-90 459 158)"/>
+  <text x="459" y="160" font-size="42" font-weight="700" text-anchor="middle" fill="#48cae4">3</text>
+  <text x="459" y="188" font-size="14" text-anchor="middle" fill="#7fa6c9">days</text>
+  <text x="459" y="234" font-size="16" text-anchor="middle" fill="#7fa6c9">2026-12-16 -&gt; 2026-12-18</text>
+  <text x="628" y="98" font-size="19" letter-spacing="0.5" fill="#7fa6c9">LONGEST STREAK</text>
+  <text x="628" y="162" font-size="44" font-weight="700" fill="#e6f4ff">3 days</text>
+  <text x="628" y="204" font-size="20" fill="#7fa6c9">2026-12-10</text>
+  <text x="628" y="230" font-size="20" fill="#7fa6c9">to 2026-12-12</text>
+</g>
+</svg>

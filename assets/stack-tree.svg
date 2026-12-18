@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 680" width="100%" role="img" aria-label="Stack tree for ImKhinne">
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+  <rect width="880" height="680" fill="#040b16"/>
+  <rect x="16" y="16" width="848" height="648" rx="18" fill="#091526" stroke="#193957" stroke-width="2"/>
+  <rect x="17" y="17" width="846" height="47" rx="17" fill="#040b16" opacity="0.45"/>
+  <line x1="16" y1="64" x2="864" y2="64" stroke="#193957" stroke-width="1.5"/>
+  <circle cx="40" cy="40" r="5" fill="#193957"/>
+  <circle cx="58" cy="40" r="5" fill="#0077b6"/>
+  <circle cx="76" cy="40" r="5" fill="#00b4d8"/>
+  <text x="102" y="46" font-size="20" fill="#7fa6c9">khinne@ocean-node:~$ tree /opt/stack --depth=2</text>
+  <text x="840" y="46" font-size="16" letter-spacing="1.5" text-anchor="end" fill="#48cae4">STACK</text>
+  <line x1="16" y1="630" x2="864" y2="630" stroke="#193957" stroke-width="1"/>
+  <text x="40" y="652" font-size="15" fill="#7fa6c9">stack map / synced 2026-12-18</text>
+<g>
+    <rect x="290" y="82" width="300" height="52" rx="26" fill="#040b16" stroke="#00b4d8" stroke-width="1.5"/>
+    <circle cx="314" cy="108" r="4.5" fill="#48cae4"/>
+    <text x="446" y="115" font-size="19" text-anchor="middle" fill="#e6f4ff">khinne@ocean-node:~$</text>
+  </g>
+  <line x1="440" y1="134" x2="440" y2="154" stroke="#193957" stroke-width="2"/>
+  <line x1="234" y1="154" x2="646" y2="154" stroke="#193957" stroke-width="2"/>
+  <line x1="234" y1="154" x2="234" y2="172" stroke="#193957" stroke-width="2"/>
+  <line x1="646" y1="154" x2="646" y2="172" stroke="#193957" stroke-width="2"/>
+  <line x1="234" y1="360" x2="234" y2="400" stroke="#193957" stroke-width="2"/>
+  <line x1="646" y1="360" x2="646" y2="400" stroke="#193957" stroke-width="2"/>
+  <circle cx="440" cy="154" r="4" fill="#00b4d8"/>
+  <circle cx="234" cy="172" r="3.5" fill="#48cae4"/>
+  <circle cx="646" cy="172" r="3.5" fill="#48cae4"/>
+  <circle cx="234" cy="400" r="3.5" fill="#48cae4"/>
+  <circle cx="646" cy="400" r="3.5" fill="#48cae4"/>
+  <g>
+    <rect x="40" y="172" width="388" height="188" rx="14" fill="#071322" stroke="#193957" stroke-width="1.5"/>
+    <rect x="41" y="198" width="3" height="38" rx="1.5" fill="#00b4d8"/>
+    <g transform="translate(364 190)"><rect width="44" height="44" rx="10" fill="#040b16" stroke="#193957" stroke-width="1.5"/><path d="M22 6 L36 14 V30 L22 38 L8 30 V14 Z" fill="none" stroke="#00b4d8" stroke-width="2.5"/><circle cx="22" cy="22" r="5" fill="#48cae4"/></g>
+    <text x="62" y="216" font-size="25" font-weight="700" fill="#e6f4ff">Rust / Systems</text>
+    <text x="62" y="260" font-size="19" fill="#7fa6c9">khinne-rs bot engine</text>
+    <text x="62" y="288" font-size="19" fill="#7fa6c9">compile-time plugins</text>
+    <text x="62" y="316" font-size="19" fill="#7fa6c9">SHA-256 launcher</text>
+  </g>
+  <g>
+    <rect x="452" y="172" width="388" height="188" rx="14" fill="#071322" stroke="#193957" stroke-width="1.5"/>
+    <rect x="453" y="198" width="3" height="38" rx="1.5" fill="#0077b6"/>
+    <g transform="translate(776 190)"><rect width="44" height="44" rx="10" fill="#040b16" stroke="#193957" stroke-width="1.5"/><rect x="8" y="13" width="28" height="22" rx="8" fill="none" stroke="#00b4d8" stroke-width="2.5"/><line x1="22" y1="13" x2="22" y2="7" stroke="#48cae4" stroke-width="2.5"/><circle cx="22" cy="6" r="2.5" fill="#48cae4"/><circle cx="16" cy="24" r="2.5" fill="#e6f4ff"/><circle cx="28" cy="24" r="2.5" fill="#e6f4ff"/></g>
+    <text x="474" y="216" font-size="25" font-weight="700" fill="#e6f4ff">JS / Node.js + Bot</text>
+    <text x="474" y="260" font-size="19" fill="#7fa6c9">alyaoffcid / animehub</text>
+    <text x="474" y="288" font-size="19" fill="#7fa6c9">archivetune / donghive</text>
+    <text x="474" y="316" font-size="19" fill="#7fa6c9">Node.js ESM scrapers</text>
+  </g>
+  <g>
+    <rect x="40" y="400" width="388" height="188" rx="14" fill="#071322" stroke="#193957" stroke-width="1.5"/>
+    <rect x="41" y="426" width="3" height="38" rx="1.5" fill="#48cae4"/>
+    <g transform="translate(364 418)"><rect width="44" height="44" rx="10" fill="#040b16" stroke="#193957" stroke-width="1.5"/><ellipse cx="22" cy="12" rx="14" ry="6" fill="none" stroke="#00b4d8" stroke-width="2.5"/><path d="M8 12 V32 C8 36 36 36 36 32 V12" fill="none" stroke="#00b4d8" stroke-width="2.5"/><path d="M8 22 C8 26 36 26 36 22" fill="none" stroke="#48cae4" stroke-width="2.5"/></g>
+    <text x="62" y="444" font-size="25" font-weight="700" fill="#e6f4ff">Web / Database</text>
+    <text x="62" y="488" font-size="19" fill="#7fa6c9">SQLite + REST APIs</text>
+    <text x="62" y="516" font-size="19" fill="#7fa6c9">templateviral / wibuku</text>
+    <text x="62" y="544" font-size="19" fill="#7fa6c9">catalog + media tools</text>
+  </g>
+  <g>
+    <rect x="452" y="400" width="388" height="188" rx="14" fill="#071322" stroke="#193957" stroke-width="1.5"/>
+    <rect x="453" y="426" width="3" height="38" rx="1.5" fill="#7fa6c9"/>
+    <g transform="translate(776 418)"><rect width="44" height="44" rx="10" fill="#040b16" stroke="#193957" stroke-width="1.5"/><rect x="11" y="5" width="22" height="34" rx="5" fill="none" stroke="#00b4d8" stroke-width="2.5"/><path d="M17 20 L21 24 L17 28" fill="none" stroke="#48cae4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="23" y="27" width="6" height="2.5" rx="1.2" fill="#48cae4"/></g>
+    <text x="474" y="444" font-size="25" font-weight="700" fill="#e6f4ff">Android / Termux</text>
+    <text x="474" y="488" font-size="19" fill="#7fa6c9">SSH on mobile</text>
+    <text x="474" y="516" font-size="19" fill="#7fa6c9">Termux toolchain</text>
+    <text x="474" y="544" font-size="19" fill="#7fa6c9">Android dev shell</text>
+  </g>
+</g>
+</svg>

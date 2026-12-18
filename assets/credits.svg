@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="100%" role="img" aria-label="Credits for Khinne">
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+  <rect width="880" height="340" fill="#040b16"/>
+  <rect x="16" y="16" width="848" height="308" rx="18" fill="#091526" stroke="#193957" stroke-width="2"/>
+  <rect x="17" y="17" width="846" height="47" rx="17" fill="#040b16" opacity="0.45"/>
+  <line x1="16" y1="64" x2="864" y2="64" stroke="#193957" stroke-width="1.5"/>
+  <circle cx="40" cy="40" r="5" fill="#193957"/>
+  <circle cx="58" cy="40" r="5" fill="#0077b6"/>
+  <circle cx="76" cy="40" r="5" fill="#00b4d8"/>
+  <text x="102" y="46" font-size="20" fill="#7fa6c9">khinne@ocean-node:~$ cat /etc/credits</text>
+  <text x="840" y="46" font-size="16" letter-spacing="1.5" text-anchor="end" fill="#48cae4">CREDITS</text>
+  <line x1="16" y1="290" x2="864" y2="290" stroke="#193957" stroke-width="1"/>
+  <text x="40" y="312" font-size="15" fill="#7fa6c9">clean text slots / synced 2026-12-18</text>
+<text x="56" y="110" font-size="34" font-weight="700" fill="#e6f4ff">Khinne (ImKhinne)</text>
+  <text x="56" y="142" font-size="19" fill="#7fa6c9">independent developer / WhatsApp bot + web tools</text>
+  <line x1="56" y1="158" x2="824" y2="158" stroke="#193957" stroke-width="1.5"/>
+  <g>
+        <text x="56" y="190" font-size="15" letter-spacing="1.5" fill="#48cae4">DATA</text>
+        <text x="170" y="190" font-size="19" fill="#e6f4ff">GitHub REST + GraphQL snapshot</text>
+      </g>
+  <g>
+        <text x="56" y="220" font-size="15" letter-spacing="1.5" fill="#48cae4">ASSETS</text>
+        <text x="170" y="220" font-size="19" fill="#e6f4ff">Original SVG vectors / no photos</text>
+      </g>
+  <g>
+        <text x="56" y="250" font-size="15" letter-spacing="1.5" fill="#48cae4">SYNC</text>
+        <text x="170" y="250" font-size="19" fill="#e6f4ff">Node.js ESM generator + GitHub Actions daily</text>
+      </g>
+</g>
+</svg>
